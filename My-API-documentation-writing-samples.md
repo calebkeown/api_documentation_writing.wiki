@@ -1,0 +1,13 @@
+This is Caleb Keown's technical writing portfolio.
+
+# Sample Stripe API Documentation
+## Introduction
+ -> What is Stripe; what this API is all about; what this API can be used for.
+## How to connect to the Stripe API
+ -> Give the base URL; you need to register for an account on stripe.com to be able to get full access to the API.
+## How to authenticate to the Stripe API
+ -> instructions on how to get to and obtain the API key; what types of authentication Stripe supports (bearer token etc.), give an example of how each might look;
+## Requests and responses for the Stripe API
+ -> What requests can you use; what responses can you expect;
+## Functionality
+ -> What can you do with the Stripe API as a developer (check balance on a credit card, create charges, work with customers, deal with disputes, files etc. Write about one functionality at a time);
