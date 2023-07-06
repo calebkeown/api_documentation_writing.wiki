@@ -18,3 +18,25 @@ The response will return standard codes.
 
 Response Code `200 OK`:
 
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "gbp",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "gbp",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
