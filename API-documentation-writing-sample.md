@@ -18,7 +18,7 @@ The response will return standard codes.
 
 Response Code `200 OK`:
 
-`{
+{
     "object": "balance",
     "available": [
         {
@@ -39,4 +39,4 @@ Response Code `200 OK`:
             }
         }
     ]
-}`
+}
