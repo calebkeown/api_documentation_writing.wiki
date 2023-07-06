@@ -13,4 +13,8 @@ This is Caleb Keown's technical writing portfolio.
  -> What can you do with the Stripe API as a developer (check balance on a credit card, create charges, work with customers, deal with disputes, files etc. Write about one functionality at a time)
 ### Balance
 Use the **Balance** request to find out how much money is available on a credit card.
-You can perform a GET operation only with this API request. The end point for this operation is `{{baseUrl}}/v1/balance`
+You can perform a `GET` operation only with this API request. The end point for this operation is `{{baseUrl}}/v1/balance`.
+The response will return standard codes.
+
+Response Code `200 OK`:
+
