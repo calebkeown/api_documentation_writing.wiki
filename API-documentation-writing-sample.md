@@ -40,3 +40,7 @@ Response Code `200 OK`:
         }
     ]
 }`
+
+### Parameters
+
+`parameter1` (give it the name developers tell you) - use it when..., what its value/type is; whether it's optional or mandatory; any prefixed values; example.
