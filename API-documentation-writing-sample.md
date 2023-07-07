@@ -2,9 +2,19 @@ This is Caleb Keown's technical writing portfolio.
 
 # Sample Stripe API Documentation
 ## Introduction
- -> What is Stripe; what this API is all about; what this API can be used for.
+
+Stripe is a software platform that enables millions of businesses of all sizes to use its software and APIs to accept payments, send payouts, and manage their businesses online.
+
+The Stripe API is organized around the [REST framework](http://en.wikipedia.org/wiki/Representational_State_Transfer). Our API has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
+
+You can use the Stripe API in test mode, which doesn't affect your live data or interact with the banking networks. The API key you use to [authenticate](https://stripe.com/docs/api#authentication) the request determines whether the request is in live mode or test mode.
+
+The Stripe API doesn't support bulk updates. You can work on only one object per request.
+
 ## How to connect to the Stripe API
- -> Give the base URL; you need to register for an account on stripe.com to be able to get full access to the API.
+
+Connect to the Stripe API by going to the base URL `https://api.stripe.com`. To be able to get full access to the API, you need to register for an account on [our website] (stripe.com).
+
 ## How to authenticate to the Stripe API
  -> instructions on how to get to and obtain the API key; what types of authentication Stripe supports (bearer token etc.), give an example of how each might look;
 ## Requests and responses for the Stripe API
@@ -43,4 +53,4 @@ Response Code `200 OK`:
 
 ### Parameters
 
-`parameter1` (give it the name developers tell you) - use it when..., what its value/type is; whether it's optional or mandatory; any prefixed values; example.
+Use the mandatory parameter `balancecheck`. what its value/type is; any prefixed values; example.
