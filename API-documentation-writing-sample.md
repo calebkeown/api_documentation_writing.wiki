@@ -13,7 +13,7 @@ The Stripe API doesn't support bulk updates. You can work on only one object per
 
 ## How to connect to the Stripe API
 
-Connect to the Stripe API by going to the base URL `https://api.stripe.com`. To be able to get full access to the API, you need to register for an account on [our website](stripe.com).
+Connect to the Stripe API by going to the base URL `https://api.stripe.com`. To be able to get full access to the API, you need to register for an account on [our website](https://stripe.com).
 
 ## How to authenticate to the Stripe API
  -> instructions on how to get to and obtain the API key; what types of authentication Stripe supports (bearer token etc.), give an example of how each might look;
