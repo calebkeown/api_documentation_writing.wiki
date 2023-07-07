@@ -1,5 +1,3 @@
-This is Caleb Keown's technical writing portfolio.
-
 # Sample Stripe API Documentation
 ## Introduction
 
